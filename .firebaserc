@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "ruposheebazar",
+    "y": "ruposhee-bazar",
+    "production": "ruposhee-bazar"
+  },
+  "targets": {},
+  "etags": {}
+}
