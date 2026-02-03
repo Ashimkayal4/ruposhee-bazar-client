@@ -300,7 +300,7 @@ const ProductsDetails = () => {
                     </div>
 
                     <div className="border border-dotted border-yellow-900 p-4 space-y-1">
-                        <p>এই পণ্যের সম্পর্কে প্রশ্ন আছে ? অনুগ্রহ করে ফোন করুন</p>
+                        <p>এই পণ্যের সম্পর্কে প্রশ্ন আছে ?? অনুগ্রহ করে ফোন করুন</p>
                         <div className="flex items-center gap-2">
                             <FaPhoneAlt className="text-yellow-900" />
                             <span className="text-yellow-900 font-medium">+8801990-835127</span>
